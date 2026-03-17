@@ -27,6 +27,7 @@ Input validation:
 
 - Currently the search bar only checks if the user input is empty or null after being trimmed
 - Further checks should be added to check for something that isn't a valid id
+- Packages to consider, formik, Zod, yup for schemas if we add additional filter/search paramters to send to backend
 
 Grabbed from comments:
 
