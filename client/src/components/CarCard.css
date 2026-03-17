@@ -1,0 +1,41 @@
+/* Could add media queries to make the card a square on smaller screens */
+
+.car-card {
+  padding: 10px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 2px solid black;
+  margin: 0;
+}
+
+.title {
+  font-size: 1.1rem;
+}
+
+.details {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(130px, 1fr));
+  gap: 8px;
+}
+
+.item {
+  font-weight: 300;
+}
+
+.data dt {
+  font-weight: 700;
+}
+
+.data dd {
+  margin: 0;
+}
+
+.data dt::after {
+  content: ": ";
+}
+
+.data .currency::before {
+  content: "£";
+}
